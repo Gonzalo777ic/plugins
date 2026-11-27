@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "FlowDesk · Solicitud de pago desde OC",
+  "version": "1.3.2",
+  "description": "En la consulta de órdenes de compra genera la solicitud de pago (con CC) o la de reembolso.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.flowdeskerp.com/*", "https://*.flowdeskerp.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

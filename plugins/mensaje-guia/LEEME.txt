@@ -1,0 +1,9 @@
+INSTALACIÓN (Chrome / Edge)
+1. chrome://extensions -> activar "Modo de desarrollador".
+2. "Cargar descomprimida" -> carpeta mensaje-guia (si ya la tenías, pulsa recargar).
+3. En "Consulta de órdenes de compra" aparece la columna "Mensaje".
+   "Guía" abre el texto para reenviar la factura y la guía de remisión al correo de compras.
+   El saludo sale de la hora (Buenos días, Buenas tardes o Buenas noches) y se puede cambiar.
+   Razón social, empresa y número de OC salen de la fila.
+   El texto de la compra sale de las Observaciones de Datos generales.
+   "Copiar mensaje" lo deja en el portapapeles. No envía el correo ni modifica la orden.

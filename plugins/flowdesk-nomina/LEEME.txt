@@ -1,0 +1,6 @@
+INSTALACIÓN (Chrome / Edge)
+1. Descomprime esta carpeta.
+2. Ve a chrome://extensions  y activa "Modo de desarrollador".
+3. Clic en "Cargar descomprimida" y elige la carpeta flowdesk-nomina.
+4. Entra a https://www.flowdeskerp.com/Contrato/Index, carga la lista (botón Leer)
+   y pulsa el botón azul "Listado personal" (abajo a la derecha).

@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "FlowDesk · Subir varios anexos",
+  "version": "1.0.0",
+  "description": "En los anexos de un pedido sube varios archivos, cada uno con su tipo y comentario.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.flowdeskerp.com/Pedido/*",
+        "https://www.flowdeskerp.com/Srvcs/UploadAnexo/*",
+        "https://*.flowdeskerp.com/Pedido/*",
+        "https://*.flowdeskerp.com/Srvcs/UploadAnexo/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

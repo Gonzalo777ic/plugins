@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FlowDesk · Listado de personal activo",
+  "version": "1.0.0",
+  "description": "Extrae Nombres y Apellidos, DNI y Área de Contratos (solo activos), copia al portapapeles o exporta a Excel por empresa.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.flowdeskerp.com/Contrato*",
+        "https://*.flowdeskerp.com/Contrato*"
+      ],
+      "js": ["lib/xlsx.full.min.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

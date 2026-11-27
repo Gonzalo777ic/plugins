@@ -1,0 +1,23 @@
+---
+description: Contexto del repo de plugins internos para Flowdesk ERP
+alwaysApply: true
+---
+
+# Plugins internos de Flowdesk
+
+Este repo guarda extensiones de navegador (Chrome/Edge, Manifest V3) que automatizan el ERP de la empresa en https://www.flowdeskerp.com/. El ERP no expone APIs usables; la extensión opera la interfaz ya autenticada.
+
+También cubre plugins que agilizan solicitudes o mensajes repetitivos. Cada plugin hace una tarea concreta.
+
+## Límites
+
+- El usuario es empleado autorizado. La extensión actúa con su sesión abierta. No guarda contraseñas, cookies ni tokens, y no evita el login.
+- Permisos de host solo para `https://www.flowdeskerp.com/*` y, si hace falta, el storage de logos `https://flowdesk.blob.core.windows.net/`.
+- No commitear `.env`, exportaciones reales (clientes, empleados, stocks, planillas) ni capturas con datos de negocio.
+- Lecturas y consultas se pueden automatizar. Crear, aprobar, registrar o enviar exige confirmación explícita del usuario antes del submit.
+
+## Cómo trabajar en Cursor
+
+- Inspeccionar la pantalla real con el navegador de Cursor, con la sesión ya iniciada. No inventar selectores.
+- Una tarea = un plugin en `plugins/<slug>/`. Reutilizar `shared/` cuando el código lo usen dos plugins.
+- Al cambiar el DOM del ERP, actualizar el plugin existente. No copiar el plugin a una carpeta de año o de versión.

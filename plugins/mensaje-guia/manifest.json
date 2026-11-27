@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FlowDesk · Mensaje de guía y factura",
+  "version": "1.0.0",
+  "description": "En la consulta de órdenes de compra arma el mensaje para reenviar la factura y la guía de remisión.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.flowdeskerp.com/OrdenCompra/Index*",
+        "https://*.flowdeskerp.com/OrdenCompra/Index*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

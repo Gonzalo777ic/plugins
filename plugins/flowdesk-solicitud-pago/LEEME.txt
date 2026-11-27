@@ -1,0 +1,8 @@
+INSTALACIÓN / ACTUALIZACIÓN (Chrome / Edge)
+1. chrome://extensions -> activar "Modo de desarrollador".
+2. "Cargar descomprimida" -> carpeta flowdesk-solicitud-pago (si ya la tenías, pulsa el botón de recargar de la extensión).
+3. En "Consulta de órdenes de compra" aparece la columna "Pago".
+   "💵 Solicitud" arma la solicitud de pago. Lee cada ítem de la OC (pantalla Editar ítem) y rellena CC y Sub CC.
+   "Reembolso" arma la solicitud de reembolso. Empresa, proveedor y el número de OC salen de la fila.
+   Envío y concepto salen de las Observaciones de Datos generales. El monto queda en blanco.
+   Si el CC no aparece, pulsa "🛠 Diagnóstico" y pega el texto en el chat.

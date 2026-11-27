@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "FlowDesk · Buscar en compras",
+  "version": "1.0.0",
+  "description": "Busca palabras en las observaciones y en las descripciones de las órdenes de compra.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.flowdeskerp.com/OrdenCompra/Index*",
+        "https://www.flowdeskerp.com/OrdenCompra/Reportedetallado*",
+        "https://www.flowdeskerp.com/OrdenCompra/ReporteDetallado*",
+        "https://*.flowdeskerp.com/OrdenCompra/Index*",
+        "https://*.flowdeskerp.com/OrdenCompra/Reportedetallado*",
+        "https://*.flowdeskerp.com/OrdenCompra/ReporteDetallado*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

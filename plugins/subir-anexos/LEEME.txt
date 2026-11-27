@@ -1,0 +1,7 @@
+INSTALACIÓN (Chrome / Edge)
+1. chrome://extensions -> activar "Modo de desarrollador".
+2. "Cargar descomprimida" -> carpeta subir-anexos (si ya la tenías, pulsa recargar).
+3. En el pedido, pestaña Anexos, junto a "Subir archivo" aparece "Subir varios".
+   Eliges varios archivos, pones el tipo (etiqueta) y un comentario a cada uno.
+   "Subir" los envía uno tras otro al mismo formulario del ERP.
+   No se envía nada hasta ese botón. El archivo de a uno del ERP sigue disponible.

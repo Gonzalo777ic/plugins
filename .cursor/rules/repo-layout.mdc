@@ -1,0 +1,29 @@
+---
+description: Estructura del repo y criterio de versiones de plugins
+alwaysApply: true
+---
+
+# Estructura
+
+```
+plugins/<slug>/          una extensión por herramienta
+  manifest.json          version semver; es la versión publicada
+  src/background/        service worker MV3
+  src/content/           scripts de la página del ERP
+  src/popup/             acción del usuario
+  src/options/           solo si hay ajustes
+shared/                  código usado por 2 o más plugins
+  tenant.js              empresa activa (GEXIM / FCM)
+  dom.js                 esperas, formularios, tablas
+  messaging.js           popup ↔ content ↔ background
+```
+
+El slug es la herramienta (`consulta-stocks`, `mensaje-requerimiento`), en kebab-case. El año del repo no es una carpeta.
+
+## Versiones
+
+Mejorar el plugin en su misma carpeta. Git conserva la historia; `manifest.json` lleva la versión (`1.1.0`).
+
+No crear `plugins/2026/` ni `plugins/2027/`, ni duplicar por empresa (`plugins/gexim/...`). GEXIM y FCM se distinguen en runtime.
+
+Carpeta nueva solo si la versión anterior tiene que seguir instalada mientras se reescribe, y el slug lo dice (`pedido-ventas-v2`).

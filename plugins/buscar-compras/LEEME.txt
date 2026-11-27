@@ -1,0 +1,8 @@
+INSTALACIÓN (Chrome / Edge)
+1. chrome://extensions -> activar "Modo de desarrollador".
+2. "Cargar descomprimida" -> carpeta buscar-compras.
+3. Abre Consulta de órdenes de compra o Reporte detallado de compras.
+4. Pulsa "Buscar en compras", escribe palabras (todas deben aparecer) y busca.
+   Respeta la empresa y las fechas del filtro de esa pantalla.
+   Lee la descripción de cada línea del reporte y las Observaciones de Datos generales.
+   No crea ni modifica órdenes.

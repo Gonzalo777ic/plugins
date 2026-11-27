@@ -1,0 +1,25 @@
+---
+description: Mapa y patrones de UI de Flowdesk ERP multitenant
+alwaysApply: true
+---
+
+# Flowdesk ERP
+
+Host: `https://www.flowdeskerp.com/`. Tras el login el home está vacío; el trabajo está en las pantallas de módulo. Rutas MVC: `/Controlador/Accion` (ejemplo `/Stocks/Index`, `/Cliente`, `/Empleado/Index`).
+
+Empresas en el mismo sitio. En pantallas con filtro, `#filtro_empresa`: `1` = GEXIM S.A.C., `2` = FIBRAS CORTADAS Y MONOFILAMENTOS S.A.C. (FCM). Hay un enlace «Elegir empresa». El logo del navbar cambia por instancia (`flowdesk.blob.core.windows.net/imginstancia/`). Detectar la empresa activa antes de leer o escribir; no asumir GEXIM.
+
+## Módulos del navbar `#themenu`
+
+Configuración, Compras, Ventas, Logística, Producción, Facturación, Cuentas por pagar, RRHH, Otros (Reportes en `/ReportesUsuario/Index`). Ítems: `a.dropdown-item`.
+
+## Patrón de pantalla
+
+- Consultas: formulario GET con campos `filtro_*`, botón «Leer» (`button.btn.btn-info`) y tabla `table.table-sm.table-hover`.
+- Paginación: hidden `Page` y `SelPag`, combo `#ComboSetPage` (10/50/100).
+- Exportación habitual: enlace «Exportar a excel».
+- La página ya carga jQuery 3.6.4, Bootstrap 5.3 y Select2. No inyectar otro jQuery.
+- IDs repetidos (`navbarDropdownMenuLink`, a veces `filtro_codigo`). Acotar el selector al formulario visible.
+- Login móvil redirige a `/Account/Loginm`. Los plugins apuntan al escritorio.
+
+Ejemplos de rutas: requerimientos `/Requerimiento/Index`, proveedores `/Proveedor`, clientes `/Cliente`, stocks `/Stocks/Index`, empleados `/Empleado/Index`.

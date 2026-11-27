@@ -1,0 +1,23 @@
+---
+description: Convenciones Manifest V3 para los plugins de Flowdesk
+globs: plugins/**/*.{js,mjs,json,html,css}
+alwaysApply: false
+---
+
+# Extensión
+
+Manifest V3. `host_permissions` y `content_scripts.matches` limitados a `https://www.flowdeskerp.com/*`.
+
+El content script no envía formularios de alta, aprobación o registro por su cuenta. Muestra el resumen y espera el gesto del usuario.
+
+Preferir `name` e `id` estables del formulario visible. Si el selector depende de un texto de columna o de un `nth-child`, dejar un comentario con la ruta de la pantalla.
+
+```javascript
+// Bien: el filtro de la consulta visible
+document.querySelector('form[action="/Stocks/Index"] #filtro_empresa')
+
+// Mal: el id existe más de una vez en la página
+document.querySelector('#filtro_codigo')
+```
+
+Código compartido se importa desde `shared/`, no se copia dentro del plugin. Textos de UI del plugin en español, igual que el ERP.
